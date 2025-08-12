@@ -1,0 +1,22 @@
+NIVEL 1 - BÁSICO
+
+1-Convertir texto a mayúsculas, minúsculas, título y capitalizado
+2-Eliminar espacios en blanco al principio y final
+3-Reemplazar una palabra por otra
+4-Concatenar dos cadenas
+5-Separar texto por comas y convertirlo en lista
+
+
+NIVEL 2 - INTERMEDIO
+
+6-Elegir un lenguaje al azar
+7-Adivinar palabra con pista en mayúsculas
+8-Generar una frase usando un número aleatorio
+
+
+
+NIVEL 3 - DESAFÍOS
+
+9- Censurar palabras prohibidas en una frase
+10-Invertir las palabras de una frase
+11. Contar cuántas vocales hay en una frase
